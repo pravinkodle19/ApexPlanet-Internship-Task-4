@@ -1,0 +1,342 @@
+
+/* ========================================
+   1. GLOBAL STYLING
+======================================== */
+
+/* Apply border-box sizing to all elements */
+* {
+    box-sizing: border-box;
+}
+
+/* Basic body styling */
+body {
+    margin: 0;
+    background: #f5f8f9;
+    color: #20323a;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ========================================
+   2. HEADER SECTION
+======================================== */
+
+/* Main header design */
+.header {
+    height: 70px;
+    background: #fff;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 8%;
+
+    box-shadow: 0 2px 14px #1231;
+}
+
+/* Website brand/logo */
+.brand {
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-decoration: none;
+    color: #20323a;
+}
+
+/* Highlight logo dot */
+.brand span {
+    color: #078b78;
+}
+
+/* Header tagline */
+.header > span {
+    color: #77868c;
+    font-size: 0.9rem;
+}
+
+
+/* ========================================
+   3. MAIN CONTAINER
+======================================== */
+
+/* Main content container */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 22px;
+}
+
+
+/* ========================================
+   4. INTRODUCTION SECTION
+======================================== */
+
+/* Center introduction content */
+.intro {
+    text-align: center;
+}
+
+/* Small introductory heading */
+.tag {
+    color: #078b78;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 0.75rem;
+}
+
+/* Main introduction heading */
+.intro h1 {
+    font-size: 2.5rem;
+    margin: 8px;
+}
+
+/* Introduction description */
+.intro p:last-child {
+    color: #718087;
+}
+
+
+/* ========================================
+   5. FILTER CONTROLS SECTION
+======================================== */
+
+/* Filter controls container */
+.controls {
+    display: grid;
+
+    /* Three columns with different widths */
+    grid-template-columns: 1fr 1.4fr 1fr;
+
+    gap: 20px;
+
+    background: white;
+    padding: 22px;
+
+    border-radius: 12px;
+    margin: 32px 0;
+
+    box-shadow: 0 5px 20px #1231;
+}
+
+/* Filter labels */
+.controls label {
+    display: grid;
+    gap: 9px;
+
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+/* Set full width for select and input */
+.controls select,
+.controls input {
+    width: 100%;
+}
+
+/* Dropdown menu styling */
+.controls select {
+    padding: 11px;
+
+    border: 1px solid #d5dfe2;
+    border-radius: 7px;
+
+    background: white;
+}
+
+/* Price slider color */
+.controls input {
+    accent-color: #087e70;
+}
+
+
+/* ========================================
+   6. PRODUCT RESULT COUNT
+======================================== */
+
+/* Result count text */
+.result-count {
+    color: #75838a;
+    font-size: 0.9rem;
+}
+
+
+/* ========================================
+   7. PRODUCT GRID
+======================================== */
+
+/* Display products in three columns */
+.grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+/* ========================================
+   8. PRODUCT CARD
+======================================== */
+
+/* Individual product card */
+.product {
+    background: white;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow: 0 7px 22px #1231;
+}
+
+
+/* ========================================
+   9. PRODUCT IMAGE / ICON AREA
+======================================== */
+
+/* Product icon container */
+.product-art {
+    height: 155px;
+
+    display: grid;
+    place-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #e3f4f0,
+        #edf1ff
+    );
+
+    font-size: 4rem;
+}
+
+
+/* ========================================
+   10. PRODUCT INFORMATION
+======================================== */
+
+/* Product information container */
+.product-info {
+    padding: 18px;
+}
+
+/* Product category text */
+.category {
+    font-size: 0.75rem;
+    color: #078b78;
+
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Product name */
+.product h2 {
+    font-size: 1.1rem;
+    margin: 7px 0;
+}
+
+
+/* ========================================
+   11. PRICE AND RATING
+======================================== */
+
+/* Price and rating container */
+.meta {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 15px;
+}
+
+/* Product price */
+.price {
+    font-size: 1.2rem;
+    font-weight: 800;
+}
+
+/* Product rating */
+.rating {
+    color: #b07816;
+}
+
+
+/* ========================================
+   12. NO RESULTS MESSAGE
+======================================== */
+
+/* Message when no products are found */
+.empty {
+    text-align: center;
+
+    color: #718087;
+
+    padding: 50px;
+}
+
+
+/* ========================================
+   13. FOOTER SECTION
+======================================== */
+
+/* Footer design */
+footer {
+    text-align: center;
+
+    padding: 25px;
+
+    color: #8b999e;
+
+    font-size: 0.85rem;
+}
+
+
+/* ========================================
+   14. TABLET RESPONSIVE DESIGN
+======================================== */
+
+/* Apply styles when screen width is 760px or less */
+@media (max-width: 760px) {
+
+    /* Display filter controls in one column */
+    .controls {
+        grid-template-columns: 1fr;
+    }
+
+    /* Display products in two columns */
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ========================================
+   15. MOBILE RESPONSIVE DESIGN
+======================================== */
+
+/* Apply styles when screen width is 500px or less */
+@media (max-width: 500px) {
+
+    /* Display products in one column */
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Reduce header horizontal padding */
+    .header {
+        padding: 0 5%;
+    }
+
+    /* Reduce tagline font size */
+    .header > span {
+        font-size: 0.75rem;
+    }
+
+    /* Adjust main container spacing */
+    .container {
+        padding: 35px 16px;
+    }
+
+}

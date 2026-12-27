@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic HTML document settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website title -->
+    <title>Pravin Kodle | Web Developer & Data Analyst</title>
+
+    <!-- SEO description -->
+    <meta name="description"
+        content="Pravin Kodle - Web Developer and Data Analyst portfolio. Explore my skills, projects and contact information.">
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="site-header">
+
+        <!-- Website logo -->
+        <a class="logo" href="#home">
+            Pravin Kodle<span>.</span>
+        </a>
+
+        <!-- Mobile navigation button -->
+        <button class="menu-btn" id="menuBtn"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+            ☰
+        </button>
+
+        <!-- Navigation links -->
+        <nav id="nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+        <section class="hero" id="home">
+
+            <!-- Introduction -->
+            <div>
+
+                <p class="eyebrow">HELLO, I'M</p>
+
+                <h1>Pravin Kodle</h1>
+
+                <h2>Web Developer & Data Analyst</h2>
+
+                <p>
+                  I'm a passionate Web Developer and Data Analyst who
+                  specializes in building responsive, user-friendly websites
+                  and transforming raw data into meaningful insights.
+                  I enjoy creating interactive web experiences, developing
+                  efficient solutions, and using data analysis to solve
+                  real-world problems.
+               </p>
+
+                <!-- View projects button -->
+                <a class="btn" href="#projects">
+                    View My Work
+                </a>
+
+                <!-- Contact button -->
+                <a class="btn" href="#contact">
+                    Contact Me
+                </a>
+
+            </div>
+
+
+            <!-- Profile Image -->
+            <div class="profile-image">
+
+                <img
+                    src="image.jpeg"
+                    alt="alter_image"
+                    class="avatar-img">
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT SECTION ================= -->
+        <section class="section" id="about">
+
+            <p class="eyebrow">GET TO KNOW ME</p>
+
+            <h2>About Me</h2>
+
+            <p class="narrow">
+                I'm a passionate Web Developer and Data Analyst
+                with a strong interest in building responsive,
+                user-friendly websites and transforming data into
+                meaningful insights.
+
+                I have experience working with HTML, CSS,
+                JavaScript, Python, and data analysis tools.
+
+                I enjoy solving problems, exploring new technologies,
+                and creating innovative projects that combine
+                development and data-driven solutions.
+
+                I'm always eager to learn, grow, and turn ideas
+                into reality through technology.
+            </p>
+
+
+            <!-- Technical Skills -->
+            <div class="skills">
+
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Python</span>
+                <span>SQL</span>
+                <span>Excel</span>
+                <span>Data Analysis</span>
+                <span>Data Visualization</span>
+                <span>Responsive Design</span>
+                <span>TensorFlow</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROJECTS SECTION ================= -->
+        <section class="section alt" id="projects">
+
+            <p class="eyebrow">WHAT I'VE BUILT</p>
+
+            <h2>My Projects</h2>
+
+            <div class="cards">
+
+                <!-- Project 1 -->
+                
+                <!-- Derma Scan Project -->
+                <article class="card">
+
+                    <div class="card-icon">🔬</div>
+
+                    <h3>Derma Scan</h3>
+
+                    <p>
+                        A Python and Streamlit-based skin analysis project
+                        designed to provide an interactive platform for
+                        exploring dermatology-related image analysis.
+                    </p>
+
+                    <div class="project-links">
+
+                        <!-- Live Demo -->
+                        <a href="https://derma-scan19.streamlit.app/"
+                          target="_blank"
+                          rel="noopener noreferrer">
+                            Live Demo →
+                        </a>
+
+                    </div>
+
+                </article>
+                <!-- Project 3 -->
+                <article class="card">
+
+                    <div class="card-icon">⌘</div>
+
+                    <h3>DataIQ</h3>
+
+                    <p>
+                        A Python and Streamlit-based data
+                        analysis application that helps users
+                        explore datasets and visualize data.
+                    </p>
+
+                    <a href="#" target="_blank">
+                        View Project →
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT SECTION ================= -->
+        <section class="section" id="contact">
+
+            <p class="eyebrow">LET'S CONNECT</p>
+
+            <h2>Contact Me</h2>
+
+            <p class="narrow">
+                Have a project idea or an opportunity?
+                Feel free to contact me. I'd love to connect!
+            </p>
+
+
+            <!-- Contact Form -->
+            <form id="contactForm" class="contact-form">
+
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Your Name"
+                    required>
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Your Email"
+                    required>
+
+                <textarea
+                    name="message"
+                    rows="5"
+                    placeholder="Your Message"
+                    required></textarea>
+
+                <button class="btn" type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+            <!-- Form response message -->
+            <p id="formMessage"
+                class="form-message"
+                aria-live="polite">
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+
+        <p>
+            © <span id="year"></span>
+            Your Name. All Rights Reserved.
+        </p>
+
+        <!-- Social and contact links -->
+        <div class="contact-links">
+
+            <!-- Email -->
+            <pre>Email : abc@gmail.com</pre>
+
+            |
+
+            <!-- GitHub -->
+            <a href="https://github.com/pravinkodle19"
+                target="_blank"
+                rel="noopener noreferrer">
+                GitHub
+            </a>
+
+            |
+
+            <!-- LinkedIn -->
+            <a href="#home"
+                target="_blank"
+                rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+        </div>
+
+        <p>Built with HTML, CSS & JavaScript.</p>
+
+    </footer>
+
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

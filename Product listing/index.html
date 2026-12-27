@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive design for mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website title -->
+    <title>ShopLite - Products</title>
+
+    <!-- Connect external CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER SECTION ================= -->
+
+    <header class="header">
+
+        <!-- Website logo -->
+        <a class="brand" href="#">
+            ShopLite<span>.</span>
+        </a>
+
+        <!-- Website tagline -->
+        <span>Simple product catalogue</span>
+
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="container">
+
+
+        <!-- ================= INTRODUCTION SECTION ================= -->
+
+        <section class="intro">
+
+            <!-- Small introductory text -->
+            <p class="tag">
+                DISCOVER YOUR PICKS
+            </p>
+
+            <!-- Main heading -->
+            <h1>Explore Products</h1>
+
+            <!-- Description -->
+            <p>
+                Filter by category, set a price limit
+                and sort the results.
+            </p>
+
+        </section>
+
+
+        <!-- ================= PRODUCT FILTER SECTION ================= -->
+
+        <section class="controls" aria-label="Product filters">
+
+
+            <!-- CATEGORY FILTER -->
+
+            <label>
+
+                Category
+
+                <!-- Dropdown menu for product categories -->
+                <select id="category">
+
+                    <!-- Show all products -->
+                    <option value="all">
+                        All categories
+                    </option>
+
+                    <!-- Electronics category -->
+                    <option value="Electronics">
+                        Electronics
+                    </option>
+
+                    <!-- Fashion category -->
+                    <option value="Fashion">
+                        Fashion
+                    </option>
+
+                    <!-- Home category -->
+                    <option value="Home">
+                        Home
+                    </option>
+
+                </select>
+
+            </label>
+
+
+            <!-- MAXIMUM PRICE FILTER -->
+
+            <label>
+
+                <!-- Price filter heading -->
+                Maximum price:
+
+                <!-- Display selected price -->
+                <strong id="priceLabel">
+                    ₹5,000
+                </strong>
+
+                <!-- Range slider for price selection -->
+                <input
+                    id="maxPrice"
+                    type="range"
+                    min="100"
+                    max="5000"
+                    step="100"
+                    value="5000">
+
+            </label>
+
+
+            <!-- PRODUCT SORTING FILTER -->
+
+            <label>
+
+                Sort by
+
+                <!-- Dropdown for sorting products -->
+                <select id="sort">
+
+                    <!-- Default product order -->
+                    <option value="default">
+                        Featured
+                    </option>
+
+                    <!-- Sort from lowest to highest price -->
+                    <option value="price-low">
+                        Price: Low to high
+                    </option>
+
+                    <!-- Sort from highest to lowest price -->
+                    <option value="price-high">
+                        Price: High to low
+                    </option>
+
+                    <!-- Sort by highest rating -->
+                    <option value="rating">
+                        Rating: High to low
+                    </option>
+
+                </select>
+
+            </label>
+
+        </section>
+
+
+        <!-- ================= PRODUCT RESULT COUNT ================= -->
+
+        <!-- Displays the number of matching products -->
+        <p id="resultCount" class="result-count"></p>
+
+
+        <!-- ================= PRODUCTS SECTION ================= -->
+
+        <!-- JavaScript dynamically displays products here -->
+        <section
+            id="products"
+            class="grid"
+            aria-live="polite">
+        </section>
+
+
+        <!-- ================= NO RESULTS MESSAGE ================= -->
+
+        <!-- Displayed when no products match the filters -->
+        <p id="noResults" class="empty" hidden>
+
+            No products match these filters.
+
+        </p>
+
+
+    </main>
+
+
+    <!-- ================= FOOTER SECTION ================= -->
+
+    <footer>
+
+        Demo catalogue · Product data is stored in JavaScript.
+
+    </footer>
+
+
+    <!-- Connect external JavaScript file -->
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>

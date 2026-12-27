@@ -1,0 +1,157 @@
+/* Reset default spacing */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 40px 16px;
+    background: linear-gradient(135deg, #dff5ef, #eaf0ff);
+    font-family: Arial, sans-serif;
+    color: #20333b;
+}
+
+/* Main application container */
+.app {
+    max-width: 650px;
+    margin: 30px auto;
+    background: white;
+    padding: 34px;
+    border-radius: 18px;
+    box-shadow: 0 18px 55px #20333b1a;
+}
+
+/* Header section */
+header {
+    text-align: center;
+}
+
+.tag {
+    color: #078b78;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin: 4px;
+}
+
+/* Add task form */
+.add-form {
+    display: flex;
+    gap: 10px;
+    margin: 28px 0;
+}
+
+.add-form input {
+    min-width: 0;
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #ccd8dc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.add-form button {
+    border: 0;
+    border-radius: 8px;
+    padding: 0 22px;
+    background: #087e70;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Task toolbar */
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    color: #718087;
+    font-size: 0.9rem;
+}
+
+.text-btn {
+    border: 0;
+    background: none;
+    color: #087e70;
+    cursor: pointer;
+}
+
+/* Task list */
+.task-list {
+    list-style: none;
+    margin: 12px 0;
+    padding: 0;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 4px;
+    border-bottom: 1px solid #edf0f1;
+}
+
+.task input {
+    width: 18px;
+    height: 18px;
+    accent-color: #087e70;
+}
+
+.task span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+/* Completed task style */
+.task.completed span {
+    text-decoration: line-through;
+    color: #9aa5aa;
+}
+
+/* Delete button */
+.delete-btn {
+    border: 0;
+    background: #fff0f0;
+    color: #c54b4b;
+    padding: 7px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Empty task message */
+.empty {
+    text-align: center;
+    color: #98a4a9;
+    padding: 28px 0;
+}
+
+.empty.hidden {
+    display: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #9aa5aa;
+    font-size: 0.8rem;
+    margin-top: 25px;
+}
+
+/* Mobile responsive design */
+@media (max-width: 480px) {
+    .app {
+        padding: 24px 18px;
+    }
+
+    .add-form {
+        flex-direction: column;
+    }
+
+    .add-form button {
+        padding: 13px;
+    }
+}

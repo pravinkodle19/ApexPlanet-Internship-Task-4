@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic HTML settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website title -->
+    <title>TaskMate - To-Do List</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main application container -->
+    <main class="app">
+
+        <!-- Header section -->
+        <header>
+
+            <p class="tag">STAY ORGANIZED</p>
+
+            <h1>TaskMate</h1>
+
+            <p>Plan your day, one task at a time.</p>
+
+        </header>
+
+        <!-- Form to add new tasks -->
+        <form id="taskForm" class="add-form">
+
+            <input
+                id="taskInput"
+                maxlength="100"
+                placeholder="What do you need to do?"
+                required
+            >
+
+            <button>Add task</button>
+
+        </form>
+
+        <!-- Task count and clear completed button -->
+        <div class="toolbar">
+
+            <span id="taskCount">0 tasks</span>
+
+            <button id="clearCompleted" class="text-btn">
+                Clear completed
+            </button>
+
+        </div>
+
+        <!-- List where JavaScript displays tasks -->
+        <ul id="taskList" class="task-list"></ul>
+        <!-- Message displayed when there are no tasks -->
+        <p id="emptyState" class="empty">
+            No tasks yet. Add your first task above!
+        </p>
+        <!-- Footer section -->
+        <footer>
+            Your tasks are saved automatically in this browser.
+        </footer>
+
+    </main>
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
